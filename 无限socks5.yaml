@@ -1,0 +1,7 @@
+proxies:
+  - name: tg-socks-proxy
+    type: socks5
+    server: 46.3.36.192
+    port: 2052
+    username: @yxmm0000
+    password: @yxmm0000
